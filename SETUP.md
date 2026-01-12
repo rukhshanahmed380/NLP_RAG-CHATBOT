@@ -2,24 +2,45 @@
 
 ## For New Users (First Time Setup)
 
-1. **Add your OpenAI API key**
+1. **Clone the repository**
+   ```powershell
+   git clone git@github.com:fahad-yaseen-dev/NLP_RAG-CHATBOT.git
+   cd NLP_RAG-CHATBOT
+   ```
+
+2. **Create virtual environment**
+   ```powershell
+   cd fyp_insight_app
+   python -m venv .venv
+   ```
+
+3. **Activate virtual environment**
+   ```powershell
+   .\.venv\Scripts\Activate.ps1
+   ```
+
+4. **Install dependencies**
+   ```powershell
+   pip install -r requirements.txt
+   ```
+
+5. **Add your OpenAI API key**
    - Open `fyp_insight_app/.env`
    - Replace the empty line with: `OPENAI_API_KEY=sk-your-key-here`
    - Save the file
 
-2. **Build the knowledge base index**
+6. **Build the knowledge base index**
    ```powershell
-   cd fyp_insight_app
    .\.venv\Scripts\python.exe -m rag.ingest
    ```
    This will take a few minutes to process 30 documents.
 
-3. **Run the chatbot**
+7. **Run the chatbot**
    ```powershell
    .\.venv\Scripts\python.exe app.py
    ```
 
-4. **Open in browser**
+8. **Open in browser**
    - Navigate to `http://127.0.0.1:7860`
 
 ## For Developers (Contributing)
@@ -57,7 +78,7 @@ git status
 git commit -m "Initial commit: FYP Insight RAG System"
 
 # Add remote
-git remote add origin https://github.com/yourusername/fyp-insight-system.git
+git remote add origin git@github.com:fahad-yaseen-dev/NLP_RAG-CHATBOT.git
 
 # Push
 git push -u origin main
