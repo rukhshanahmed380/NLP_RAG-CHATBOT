@@ -1,0 +1,103 @@
+Document ID:
+FYP-A-2021-CS-014
+Document Title:
+Final Year Project Summary: Student Services Helpdesk Chatbot with Policy-Aware Retrieval
+Document Type:
+FYP Project Summary (Archived Report Extract)
+Department / Faculty:
+Department of Computer Science, Faculty of Computing & Informatics
+Academic Year(s):
+2020–2021
+
+[Main Content]
+1. Project Identification
+- Registered Title (FYP-01): “Student Services Helpdesk Chatbot with Policy-Aware Retrieval”
+- Student Team: 2 members (BSCS)
+- Supervisor: Dr. S. Mahmood (Lecturer, NLP & Information Retrieval)
+- Co-Supervisor (Industry Liaison): Manager, Student Affairs ICT Desk
+- Viva Voce Panel: Internal Examiner (CS), External Evaluator (University Partner)
+
+2. Domain and Institutional Context
+This project was proposed to address recurrent enquiries received by the Student Affairs Office (SAO) and the Examination Cell. The institution maintains multiple policy sources (handbooks, circulars, financial aid rules, add/drop procedures) stored as PDFs and scanned notices. Students frequently receive inconsistent answers due to staff rotation and fragmented documentation.
+
+3. Problem Statement
+- Primary problem: Provide consistent, policy-aligned responses to routine student enquiries without increasing staff workload.
+- Secondary problem: Reduce response time during peak periods (registration week, fee deadlines) while ensuring traceability to official policies.
+- Constraints: Data must remain on premises; answers must reference institutional documents; system must log interactions for QA review.
+
+4. Methodology
+- Requirements elicitation:
+  - 6 stakeholder interviews (SAO staff, exam cell officer, IT helpdesk)
+  - 150 historical email queries and 3 months of call-center log sampling
+- Knowledge base preparation:
+  - Document inventory (32 PDF policy documents) with version tagging
+  - OCR for scanned circulars; manual cleanup for headers/footers
+  - Chunking strategy aligned to policy sections (e.g., “Fee Refund”, “Transcript”, “Late Registration”)
+- Retrieval and response generation:
+  - Two-stage retrieval: lexical filtering (BM25) followed by semantic re-ranking
+  - Prompting policy: instruct answer to provide (a) direct instruction, (b) required form(s), (c) office/contact, (d) citation lines
+- Evaluation:
+  - Offline QA set: 120 queries, curated by SAO with expected policy sections
+  - Human evaluation by staff using a rubric (accuracy, completeness, tone, compliance)
+
+5. Tools and Technologies
+- Backend: Python (FastAPI) with on-prem deployment
+- Indexing: Open-source vector store on a local server; PDFs parsed using a document extraction library
+- OCR: Tesseract-based pipeline with custom dictionary for institutional terms
+- UI: Web portal (React) integrated into student intranet; SSO via campus LDAP
+- Logging: PostgreSQL for query logs, document version metadata, and review notes
+
+6. Outcomes and Deliverables
+- Functional deliverables:
+  - Chat interface with “Policy Source” panel showing retrieved sections
+  - Admin console for uploading policy updates and deprecating superseded circulars
+  - Review workflow where SAO can flag incorrect answers and add canonical responses
+- Quantitative results (institutional pilot):
+  - Median response time: 2.1 seconds per query under campus network
+  - Accuracy (staff-rated “correct and usable”): 86% on pilot set
+  - Deflection estimate: ~40% of routine enquiries handled without staff intervention during registration week (pilot approximation based on ticket comparisons)
+
+7. Limitations
+- Document quality dependency: OCR errors caused occasional mis-retrieval for older scanned notices.
+- Ambiguity handling: Some questions required personal context (e.g., scholarship status) and could not be answered safely.
+- Policy conflicts: Overlapping documents (handbook vs circular) required explicit precedence rules, which were only partially implemented.
+- Lack of multilingual support: Queries in mixed Urdu/English were not reliably handled.
+
+8. Supervisor Remarks (Extract)
+- Technical depth: Strong for undergraduate level, particularly in document preprocessing, version control of policies, and evaluation design.
+- Innovation: Moderate; the novelty was primarily institutional integration and governance workflow rather than new NLP methods.
+- Academic writing: Clear problem framing; needs tighter discussion on ethical safeguards and “do-not-answer” thresholds.
+- Recommendation: Future iterations should implement a strict citation-first response mode, add role-based access for restricted policies, and formalize a policy precedence hierarchy endorsed by the Faculty Board.
+
+9. Compliance, Governance, and Operating Rules (Implementation Notes)
+- Document authority and precedence:
+  - Primary authority: University Student Handbook (latest version) and Examination Cell circulars.
+  - Secondary authority: departmental notices; used only when not in conflict with primary authority.
+  - Precedence rule drafted during pilot: “Circular overrides handbook for its validity period; expired circulars must be marked deprecated.”
+- Response governance:
+  - Citation requirement: every answer must include at least one policy excerpt in the “Policy Source” panel.
+  - Escalation requirement: questions involving personal records (fee arrears, disciplinary matters, individual transcript cases) must return a referral response and not provide procedural shortcuts.
+- Logging and review:
+  - All queries stored with timestamps and retrieved document IDs.
+  - SAO reviewers can tag an answer as “incorrect,” “incomplete,” or “unsafe,” and provide a canonical response.
+  - Review tags are used to update retrieval chunking and refine stop-words for institutional terminology.
+
+10. Evaluation Notes (Defense Panel Extract)
+- Baseline comparison:
+  - Baseline A: SAO FAQ PDF search by staff (manual keyword search).
+  - Baseline B: static FAQ web page with category browsing.
+- Panel emphasis:
+  - Traceability of responses was weighted higher than fluency.
+  - Demonstration required showing: retrieved snippets, document version label, and timestamped query log.
+- Failure cases reported:
+  - Conflicting policies (old fee notice still indexed) produced inconsistent answers.
+  - OCR-induced character errors (e.g., “fee” vs “fce”) reduced retrieval quality for older notices.
+
+11. Archival Package Submitted (Summary)
+- Final report + appendices (QA set, interview notes, consent records for log usage where applicable)
+- Source code repository (credentials removed) + deployment runbook for campus server
+- Document inventory spreadsheet with version tags and deprecation flags
+- Pilot evaluation workbook (staff ratings and issue categories)
+
+Intended Use in FYP Insight System:
+- Enables retrieval for queries about chatbot-based FYPs, policy document integration, evaluation metrics, and limitations of institution-bound QA systems.

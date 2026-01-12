@@ -1,0 +1,79 @@
+Document ID:
+FYP-E-2023-QEC-TR-006
+Document Title:
+Trend Report: Recurring Evaluation Weaknesses and Recommended Interventions
+Document Type:
+Trend & Gap Analysis Report
+Department / Faculty:
+Quality Enhancement Cell (QEC) – Faculty of Computing & Informatics
+Academic Year(s):
+2019–2020 to 2022–2023
+
+[Main Content]
+1. Purpose
+This report focuses on recurring evaluation weaknesses observed across multiple FYP cycles, with the aim of recommending targeted interventions at curriculum and process levels. It synthesizes panel feedback and supervisor notes to identify where students struggle consistently.
+
+2. Summary of Persistent Weakness Themes
+2.1 Weak Baselines and Unclear Metrics
+- Students frequently reported outcomes without baselines.
+- Metrics were sometimes inappropriate for the task (e.g., accuracy only for imbalanced datasets).
+- Success thresholds were not declared.
+
+2.2 Limited Systematic Testing
+- Many projects lacked a documented test plan.
+- Negative tests, boundary cases, and security testing were often absent.
+- Reliability and performance targets were not validated.
+
+2.3 Governance and Ethics Gaps
+- Data permissions were unclear for institutional logs.
+- Consent and retention policies were missing for projects involving human subjects.
+- Confidentiality constraints were used to justify missing evaluation evidence.
+
+2.4 Overclaiming Technical Depth
+- “AI-based” projects sometimes implemented rule-based systems without justification.
+- Security projects used tools without analysis or mitigation planning.
+
+3. Root Causes (Interpreted)
+- Evaluation is treated as a late-stage report chapter rather than a design requirement.
+- Students have uneven exposure to experimental reporting.
+- Supervisors vary in enforcing reproducibility artifacts.
+
+4. Recommended Interventions
+4.1 Proposal Defense: Evaluation Gate
+- Require each proposal to include:
+  - baseline definition
+  - metric list with thresholds
+  - test plan outline
+  - dataset statement and approvals (if applicable)
+
+4.2 Mid-Semester “Evaluation Clinic”
+- A short workshop covering:
+  - split strategies, leakage checks
+  - baseline selection
+  - test evidence presentation
+  - operational metrics for deployed systems
+
+4.3 Standardized Templates
+- Introduce templates for:
+  - dataset statements
+  - threat models for security projects
+  - deployment runbooks and archival packages
+
+4.4 Panel Calibration Notes
+- Provide exemplar “excellent” evaluation sections from prior reports.
+- Ensure panels use consistent interpretation of rubric descriptors.
+
+5. Monitoring Improvement
+- QEC to track:
+  - frequency of baselines reported
+  - presence of test plans and evidence
+  - proportion of projects with data handling statements
+- Publish annual improvement summary and update guidance accordingly.
+
+6. Recommendations for Students (Operational)
+- Maintain an evaluation logbook from week 3 onward.
+- Keep a reproducible pipeline and single evaluation script.
+- Document limitations and failure cases with evidence.
+
+Intended Use in FYP Insight System:
+- Helps answer queries about common weaknesses over time, informs supervisory guidance, and supports institutional interventions that improve evaluation rigor and governance compliance.

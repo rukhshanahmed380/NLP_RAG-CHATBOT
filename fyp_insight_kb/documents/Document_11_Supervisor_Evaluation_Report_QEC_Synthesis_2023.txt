@@ -1,0 +1,97 @@
+Document ID:
+FYP-B-2023-QEC-002
+Document Title:
+Supervisor Evaluation Synthesis Report: Faculty of Computing & Informatics (Final Defense Cycle)
+Document Type:
+Supervisor Feedback & Evaluation Report (Compiled)
+Department / Faculty:
+Quality Enhancement Cell (QEC) – Faculty of Computing & Informatics
+Academic Year(s):
+2022–2023
+
+[Main Content]
+1. Purpose and Scope
+This report consolidates supervisor and examiner feedback collected during the final defense cycle for undergraduate Final Year Projects (FYPs) in the Faculty of Computing & Informatics. The objective is to identify recurring strengths and weaknesses, calibrate evaluation standards across departments, and provide actionable guidance for subsequent cohorts.
+
+2. Data Sources and Coverage
+- Sources:
+  - Supervisor evaluation forms (FYP-DEF-04) submitted within 7 days of defense
+  - Internal examiner marking sheets and viva notes
+  - External evaluator brief comments (where applicable)
+- Coverage:
+  - Total projects reviewed: 96
+  - Departments: Computer Science, Software Engineering, Information Technology, Data Science, Information Security
+  - Project domains: AI/ML, Web Systems, Cybersecurity, IoT/Embedded, Data Analytics
+
+3. Evaluation Criteria (Faculty Standard)
+Evaluation remarks were categorized against the faculty rubric dimensions:
+- Problem Definition and Motivation
+- Literature Review and Related Work
+- Methodology and Technical Implementation
+- Experimental Validation / Testing
+- Documentation Quality and Academic Writing
+- Viva Voce Performance and Demonstration
+- Ethics, Privacy, and Compliance (where applicable)
+
+4. Common Strengths Observed
+4.1 Clear Institutional Problem Framing
+- Projects aligned to campus operational needs (student services, LMS, lab management) were consistently rated higher for relevance.
+- Supervisors noted improved stakeholder engagement compared to prior cycle, reflected by documented interviews and requirement traceability.
+
+4.2 Implementation Completeness
+- Full-stack prototypes with deployment artifacts (Docker scripts, server configuration notes) were more common.
+- Projects that included role-based access control and audit logging were favorably assessed, even when features were limited.
+
+4.3 Improved Presentation and Demonstrations
+- Demonstrations increasingly used realistic datasets and scenario-driven walkthroughs.
+- Several teams provided fallback plans (video demo, offline mode) which reduced viva disruptions.
+
+5. Common Weaknesses Observed
+5.1 Superficial Literature Review
+- Frequent issue: literature section summarized tools rather than comparing approaches.
+- Weak linkage between selected methodology and cited evidence.
+- Over-reliance on non-peer-reviewed sources and insufficient use of library databases.
+
+5.2 Inadequate Evaluation Design
+- Many projects reported “accuracy” or “performance” without a clear baseline.
+- Testing focused on functional demos, with limited systematic testing (unit, integration, security testing).
+- For ML projects, inadequate dataset descriptions (source, consent, class imbalance, data leakage risk).
+
+5.3 Technical Depth Not Matching Claims
+- Several projects claimed “AI-driven” functionality but used rules or simple keyword matching without justification.
+- Cybersecurity projects sometimes implemented scanning tools but lacked threat models and risk assessments.
+
+5.4 Ethics and Data Governance Gaps
+- Consent and retention procedures were absent or treated as informal statements.
+- Use of scraped datasets without documented permission or licensing considerations.
+- Limited discussion of access controls for sensitive logs (e.g., email, network, biometric-adjacent data).
+
+6. Technical Depth Assessment (Panel Notes)
+The defense panels reported a recurring pattern:
+- Strong prototypes, weak reasoning: students could demonstrate working systems but struggled to explain trade-offs, assumptions, or limitations.
+- Overemphasis on frameworks: teams described technology stacks in detail but did not articulate why a given architecture was appropriate.
+- Monitoring and maintenance omitted: few projects addressed operational concerns (logging levels, model drift, backup/restore, incident response).
+
+7. Innovation Score Comments (Qualitative)
+- “High innovation” comments correlated with:
+  - Novel problem scoping (not merely reimplementing a known app)
+  - Integration into institutional workflow with governance (approvals, audit logs, role separation)
+  - Meaningful evaluation beyond a demo (pilot testing with stakeholders)
+- “Low innovation” comments frequently cited:
+  - Replicating common project ideas (generic e-commerce, basic chatbots)
+  - Absence of research component and limited differentiation
+
+8. Recommendations for Future Students
+- Establish a measurable baseline early (e.g., existing manual process metrics, standard ML baselines, security tool baselines).
+- Treat evaluation as a deliverable: define test plan, acceptance criteria, and reporting format in proposal stage.
+- Include ethics and governance by design: consent forms, retention schedules, access controls, and approval checkpoints.
+- Add an “operational readiness” section covering deployment, monitoring, and maintenance.
+- Use structured writing: problem statement, objectives, research questions/hypotheses (if applicable), and limitations.
+
+9. Actions Proposed to FYP Coordination Committee
+- Conduct a pre-defense “evaluation clinic” on baselines, metrics, and experimental reporting.
+- Require a one-page Data Handling Statement for projects using sensitive or personal data.
+- Standardize minimum documentation artifacts: README, deployment instructions, test evidence, and versioned requirements.
+
+Intended Use in FYP Insight System:
+- Enables cross-project queries about common weaknesses/strengths, quality standards, and actionable improvement guidance for future cohorts and supervisors.

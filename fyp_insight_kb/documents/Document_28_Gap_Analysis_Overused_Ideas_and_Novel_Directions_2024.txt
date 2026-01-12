@@ -1,0 +1,102 @@
+Document ID:
+FYP-E-2024-FCI-GAP-003
+Document Title:
+Gap Analysis Memo: Overused FYP Ideas and Recommended Novel Directions
+Document Type:
+Trend & Gap Analysis Report
+Department / Faculty:
+Faculty of Computing & Informatics – FYP Coordination Committee
+Academic Year(s):
+2020–2024
+
+[Main Content]
+1. Purpose
+This memo identifies overused undergraduate FYP ideas and outlines recommended directions that meet institutional needs while allowing meaningful differentiation and research contribution. It is intended to support topic selection discussions between students and supervisors.
+
+2. Overused Ideas (With Common Shortcomings)
+2.1 Generic Service Portals Without Stakeholder Validation
+- Examples: “hospital management,” “restaurant ordering,” “inventory system.”
+- Common shortcomings:
+  - requirements copied from generic templates
+  - no institutional sponsor or real workflow mapping
+  - demo-only evaluation
+
+2.2 “Chatbot for University” Without Governance
+- Common shortcomings:
+  - no source-of-truth documents
+  - no citation/traceability requirements
+  - no escalation path to human offices
+  - limited evaluation beyond subjective satisfaction
+
+2.3 “Smart Attendance” Without Privacy Plan
+- Common shortcomings:
+  - unclear consent procedures
+  - storing raw images without retention policy
+  - weak discussion of bias and false positives
+
+2.4 “Intrusion Detection System” Without Context
+- Common shortcomings:
+  - no threat model
+  - no campus SOC workflow alignment
+  - unrealistic evaluation datasets or missing baselines
+
+3. Areas Lacking Innovation (Opportunities)
+3.1 Evaluation and Experimental Discipline
+- Many projects innovate on features but not on evaluation.
+- Opportunity: build better measurement frameworks and reproducibility artifacts.
+
+3.2 Governance-Aware Systems
+- Many proposals omit policy precedence, audit logs, and role separation.
+- Opportunity: design systems that operationalize governance constraints.
+
+3.3 Accessibility and Inclusion
+- Many systems ignore accessibility requirements.
+- Opportunity: measurable usability improvements and inclusive design compliance.
+
+4. Recommended Novel Directions (Institution-Tailored)
+4.1 Document-Grounded Assistance Systems
+- Build assistants that answer questions by citing official documents.
+- Required differentiators:
+  - versioning and precedence rules
+  - audit logs and review workflow
+  - evaluation against staff-curated QA sets
+
+4.2 Risk and Early-Warning Analytics with Interpretable Explanations
+- Identify at-risk students or operational anomalies.
+- Required differentiators:
+  - interpretability and calibration
+  - fairness/ethics considerations
+  - advisor or analyst workflow integration
+
+4.3 Privacy-Preserving Sensing in Labs and Classrooms
+- Alternatives to biometrics: proximity, device-based check-ins with governance.
+- Required differentiators:
+  - privacy-by-design analysis
+  - opt-out and consent mechanisms
+  - evaluation of false positives/negatives
+
+4.4 Secure-by-Design Campus Service Platforms
+- Move beyond CRUD by implementing:
+  - access control matrices
+  - audit trails
+  - incident response considerations
+  - automated archival packaging
+
+5. Topic Differentiation Standard (Required in Proposal)
+Proposals must include a “Novelty and Differentiation Statement”:
+- Identify 2–3 prior departmental FYPs with similar themes.
+- State what is different in:
+  - dataset, evaluation, governance, integration, or measurable impact
+- Provide a baseline and success criteria.
+
+6. Recommendations for Students
+- Start from a stakeholder problem with measurable outcomes.
+- Design evaluation early; treat baselines and tests as deliverables.
+- Avoid claims of “AI-driven” features without dataset permission and evaluation plan.
+
+7. Recommendations for Supervisors
+- Use the differentiation statement as a gate for proposal approval.
+- Encourage narrowly scoped projects with strong validation over broad feature lists.
+
+Intended Use in FYP Insight System:
+- Helps students avoid repeated topics, supports supervisors in steering toward novel and defensible ideas, and provides concrete differentiation standards for proposal acceptance.

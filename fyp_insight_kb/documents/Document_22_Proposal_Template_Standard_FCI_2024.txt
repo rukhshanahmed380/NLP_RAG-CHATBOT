@@ -1,0 +1,144 @@
+Document ID:
+FYP-D-2024-FCI-PT-001
+Document Title:
+Standard FYP Proposal Template (Faculty of Computing & Informatics)
+Document Type:
+Proposal Template & University Guideline
+Department / Faculty:
+Faculty of Computing & Informatics – FYP Coordination Committee
+Academic Year(s):
+2023–2024 (template version v3.2)
+
+[Main Content]
+Instructions
+- This template must be used for FYP proposal submission under course codes FYP-I and FYP-II.
+- Replace bracketed fields and remove instructional lines before final submission.
+- Submit as a single PDF named: `FYP_Proposal_<RegNo>_<ProjectShortTitle>.pdf`.
+
+1. Cover Page
+- Project Title:
+- Student(s): Name(s), Registration Number(s), Program, Section
+- Supervisor: Name, Designation, Department
+- Co-Supervisor (if any):
+- Proposed Domain: (AI/ML, Data Science, Web Systems, Cybersecurity, IoT/Embedded, HCI, etc.)
+- Academic Year/Semester:
+
+2. Executive Summary (200–300 words)
+Provide a concise description of:
+- The problem and its institutional or societal context
+- The proposed approach and expected deliverables
+- The evaluation approach (how success will be measured)
+
+3. Background and Motivation
+3.1 Context
+- Describe the current workflow or environment (institutional process, user context, technical setting).
+- Identify stakeholders (end users, administrators, policy owners).
+
+3.2 Problem Statement
+- Provide a precise, testable problem statement.
+- Include constraints (privacy, time, infrastructure, deployment environment).
+
+3.3 Objectives
+List 4–7 measurable objectives. Each objective must be verifiable via evaluation criteria.
+Example format:
+- O1: Reduce average turnaround time for X process from A to B under pilot conditions.
+- O2: Achieve precision ≥ P and recall ≥ R on defined test set for Y detection task.
+
+4. Scope Definition
+4.1 In-Scope
+- Bullet list of features and constraints included.
+
+4.2 Out-of-Scope
+- Bullet list of explicitly excluded features to prevent scope creep.
+
+4.3 Assumptions and Dependencies
+- List assumptions (availability of stakeholders, access to data, approvals, lab access).
+- Identify dependencies (APIs, campus services, third-party libraries).
+
+5. Related Work and Literature Review
+- Summarize and compare at least 10 relevant sources.
+- Provide a comparative table with columns:
+  - Approach / System
+  - Dataset / Context
+  - Metrics / Evaluation
+  - Key Findings
+  - Limitations
+- Conclude with a “gap statement” explaining how the proposed work differs.
+
+6. Proposed Methodology
+6.1 System Overview
+- Provide a high-level architecture diagram and description.
+- Identify main modules and data flows.
+
+6.2 Technical Approach
+- Describe algorithms, models, or engineering methods.
+- Justify choices with references and constraints.
+
+6.3 Data Plan (Mandatory if any dataset is used)
+- Data sources and access method
+- Permission/consent status and approvals required
+- Preprocessing and anonymization plan
+- Storage location and access control
+- Retention schedule and disposal method
+
+6.4 Security and Privacy Considerations
+- Identify sensitive data elements (IDs, logs, biometrics, content).
+- Include a minimal threat model (assets, threats, mitigations).
+- Specify access control roles (student user, staff user, admin).
+
+7. Evaluation Plan
+7.1 Evaluation Questions
+State 3–5 evaluation questions. Example:
+- EQ1: Does the system improve response time compared to the baseline workflow?
+- EQ2: Does the model outperform baseline classifiers on the defined dataset?
+
+7.2 Metrics and Baselines
+- Define metrics (accuracy, PR-AUC, latency, error rate, usability score, adoption rate).
+- Define at least one baseline (manual method, existing system, simple model).
+
+7.3 Testing Strategy
+- Functional tests: acceptance criteria mapping
+- Non-functional tests: performance, security checks, reliability
+- User acceptance tests: stakeholder validation plan
+
+8. Deliverables
+- D1: Requirements specification and stakeholder sign-off notes
+- D2: System design documentation (architecture, data model)
+- D3: Implementation (codebase) and deployment instructions
+- D4: Evaluation report with results and analysis
+- D5: User manual and admin guide
+- D6: Archival package per department checklist
+
+9. Project Timeline and Milestones
+Provide a week-by-week plan aligned to the semester calendar:
+- Proposal defense
+- Prototype demo
+- Mid-term review
+- Pre-defense
+- Final defense
+Include measurable outputs for each milestone.
+
+10. Risk Register
+Provide at least 8 risks with probability and impact:
+- Data access delay
+- Stakeholder unavailability
+- Model performance below threshold
+- Ethical approval delays
+- Integration failure
+For each risk, list mitigation and fallback.
+
+11. Resources and Budget (If Applicable)
+- Hardware requirements
+- Software licenses (if any)
+- Lab access needs
+
+12. References
+- Use IEEE or APA as per department instructions.
+- Provide complete bibliographic details.
+
+Appendix A: Supervisor Approval Statement
+- Supervisor signature and date
+- Statement confirming scope feasibility and compliance expectations
+
+Intended Use in FYP Insight System:
+- Used to answer queries about proposal structure and minimum requirements; supports students in producing compliant, measurable proposals and helps supervisors verify completeness before submission.

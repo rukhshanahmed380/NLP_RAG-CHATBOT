@@ -1,0 +1,78 @@
+Document ID:
+FYP-E-2024-CS-GAP-009
+Document Title:
+Gap Analysis Report: Chatbot and Retrieval-Augmented Systems in FYPs (Quality and Improvement Areas)
+Document Type:
+Trend & Gap Analysis Report
+Department / Faculty:
+Department of Computer Science – NLP and Information Retrieval Group
+Academic Year(s):
+2020–2024
+
+[Main Content]
+1. Purpose
+This report reviews the quality patterns of chatbot and retrieval-augmented systems submitted as FYPs over the last four academic years. It identifies gaps in governance, evaluation, and institutional integration and provides recommendations to improve future project outcomes.
+
+2. Portfolio Summary
+- Projects reviewed: 17 (chatbots, FAQ bots, document-grounded assistants)
+- Common deployments:
+  - student services FAQ portals
+  - departmental helpdesks
+  - course support bots for LMS
+
+3. Strengths Observed
+- Increased adoption of document retrieval rather than purely generative responses.
+- Improved UI design and integration with intranet authentication.
+- Some projects introduced administrative document upload consoles and version tagging.
+
+4. Recurring Gaps
+4.1 Lack of Source Traceability
+- Many systems provided answers without citations or without showing the retrieved section.
+- When citations were present, they were not stable across document updates.
+
+4.2 Weak Document Governance
+- Missing policy precedence rules (handbook vs circular vs notice).
+- No version control for documents; outdated PDFs remained in index.
+- No review workflow for staff to correct or approve responses.
+
+4.3 Evaluation Deficiencies
+- Limited QA sets; evaluation based on informal testing.
+- Lack of baselines (keyword search vs retrieval).
+- Failure cases not analyzed (ambiguous queries, conflicting policies).
+
+4.4 Safety and “Do-Not-Answer” Handling
+- Few projects defined boundaries for personal records, disciplinary matters, or exceptions.
+- Escalation pathways to human offices were incomplete.
+
+5. Recommended Improvement Framework
+5.1 Governance-First Design
+- Define document owners and upload permissions.
+- Implement version tagging and deprecation of superseded documents.
+- Establish precedence rules endorsed by the relevant office.
+
+5.2 Citation-First Response Policy
+- Responses should present:
+  - short answer
+  - required steps/forms
+  - office/contact
+  - citation snippet from the governing document
+
+5.3 Evaluation Protocol
+- Build a staff-curated QA set with expected policy sections.
+- Report retrieval metrics (top-k accuracy, MRR) and answer correctness (human ratings).
+- Include stress tests for conflicting documents and ambiguous phrasing.
+
+5.4 Operational Readiness
+- Include logs for:
+  - retrieval results
+  - user feedback flags
+  - document update events
+- Define retention of chat logs and access roles.
+
+6. Recommendations for Future Students
+- Focus on one institutional office with well-defined document sources.
+- Add review workflows and measurable evaluation early.
+- Avoid “AI” claims without traceability and governance artifacts.
+
+Intended Use in FYP Insight System:
+- Supports queries like “what weaknesses were common in chatbot FYPs?” and “suggest improvements,” enabling the system to provide governance- and evaluation-focused recommendations grounded in prior institutional project patterns.

@@ -1,0 +1,77 @@
+Document ID:
+FYP-D-2024-FCI-IND-002
+Document Title:
+Guideline: Industry-Liaison FYP Proposals, Confidentiality, and NDA Handling
+Document Type:
+Proposal Template & University Guideline
+Department / Faculty:
+Faculty of Computing & Informatics – Industrial Liaison Office (ILO)
+Academic Year(s):
+2023–2024
+
+[Main Content]
+1. Purpose
+This guideline provides requirements for students proposing industry-liaison FYPs, with focus on confidentiality, intellectual property handling, and archival compliance. It addresses recurring issues where students submit incomplete proposals due to NDA constraints or omit required evaluation evidence.
+
+2. Applicability
+Applies when:
+- Project sponsor is an external organization.
+- Data, requirements, or assets are confidential.
+- Any NDA or confidentiality undertaking is requested.
+
+3. Proposal Requirements (Additional to Standard Template)
+3.1 Sponsor Details
+- Sponsor name, point of contact (role/title), and communication plan.
+- Sponsor expectations and constraints (deployment environment, compliance, performance).
+
+3.2 Scope and Change Control
+- Include a scope baseline and change control rule:
+  - What changes require sponsor sign-off.
+  - How changes will be recorded and evaluated against timeline.
+
+3.3 Evaluation and Acceptance Criteria
+- Define sponsor acceptance tests (UAT scenarios).
+- Define non-functional targets (performance, reliability, security).
+- Provide at least one baseline to demonstrate improvement (manual workflow or prior process).
+
+4. NDA and Confidentiality Handling
+4.1 NDA Review
+- All NDAs must be reviewed by the university’s legal/administrative office before signature.
+- Students must not sign NDAs independently without supervisor and ILO oversight.
+
+4.2 Confidential vs Academic Artifacts
+- Students must maintain two parallel documentation tracks:
+  - Academic track (sanitized): problem, method, evaluation, and results without confidential details.
+  - Confidential annexure: detailed sponsor materials stored under restricted access.
+
+4.3 Data Handling
+- Sponsor data must not be copied to personal devices unless explicitly authorized and encrypted.
+- Where possible, use anonymized or synthetic datasets for academic evaluation.
+
+5. IP Ownership and Licensing
+- Proposals must state anticipated IP ownership arrangement.
+- Third-party libraries and licenses must be compatible with sponsor restrictions.
+- Students must document open-source components used and their licenses.
+
+6. Archival Requirements
+- The university archive must contain a reproducible package.
+- If sponsor prohibits source code archiving:
+  - Provide a compiled demo artifact and detailed runbook.
+  - Provide test evidence and evaluation scripts where permitted.
+  - Provide a sanitized architecture and data model description.
+
+7. Common Issues Identified by ILO
+- Proposal lacks measurable evaluation due to “confidentiality.”
+- No clear change control, leading to scope overreach.
+- Unclear permission to use sponsor data.
+- Missing plan for creating a sanitized academic report.
+
+8. Recommended Milestone Notes
+- Sponsor kickoff note (week 1–2)
+- Scope baseline and sign-off (week 3)
+- Prototype demo to sponsor (week 6–7)
+- Pre-defense readiness review (week 11)
+- Handover package (final week)
+
+Intended Use in FYP Insight System:
+- Enables retrieval for questions about industry projects, NDAs/confidentiality, IP and archiving constraints, and provides concrete requirements for producing sponsor-aligned yet academically compliant proposals.

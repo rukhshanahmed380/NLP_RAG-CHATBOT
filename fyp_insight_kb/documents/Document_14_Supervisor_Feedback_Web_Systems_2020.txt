@@ -1,0 +1,85 @@
+Document ID:
+FYP-B-2020-IT-005
+Document Title:
+Supervisor Feedback Report: Web Systems FYPs (Requirements, Security, and Deployment Readiness)
+Document Type:
+Supervisor Feedback & Evaluation Report (Compiled)
+Department / Faculty:
+Department of Information Technology, Faculty of Computing & Informatics
+Academic Year(s):
+2019–2020
+
+[Main Content]
+1. Purpose
+This report compiles supervisor and examiner feedback for web systems FYPs, focusing on patterns observed in requirements engineering, security practices, and deployment readiness. It is intended to support consistent evaluation and to reduce recurring issues across cohorts.
+
+2. Portfolio Summary
+- Projects reviewed: 34
+- Typical systems:
+  - Service portals (clinic, transport, hostel requests)
+  - Internal dashboards (inventory, timetable, complaints)
+  - Mobile-responsive web applications integrated with SSO
+
+3. Evaluation Criteria (Web Systems Emphasis)
+- Requirements traceability (user stories, acceptance criteria)
+- Architecture design (separation of concerns, role-based access)
+- Security fundamentals (input validation, authentication, authorization)
+- Testing evidence (unit/integration tests, user acceptance testing)
+- Deployment and maintainability (environment configuration, backups)
+
+4. Common Strengths
+4.1 Stakeholder-Centered Requirements
+- Strong projects included process mapping and stakeholder sign-off.
+- Teams that maintained a change log managed scope changes more effectively.
+
+4.2 Usable Interfaces
+- Improved UI consistency with institutional branding and accessible layouts.
+- Effective use of role-based dashboards (student vs staff).
+
+4.3 Practical Deliverables
+- Some teams provided admin manuals, training slides, and handover notes, increasing adoption readiness.
+
+5. Common Weaknesses
+5.1 Security as an Afterthought
+- Weak password policies and lack of account lockout.
+- Inadequate authorization checks (users accessing data of other users).
+- Minimal protection against common issues such as CSRF and insecure direct object references.
+
+5.2 Incomplete Testing
+- Testing often limited to screenshots and informal demo scripts.
+- Lack of negative testing and boundary cases.
+- Database migration and rollback plans absent.
+
+5.3 Deployment and Operations Neglected
+- Environment configuration inconsistencies between development and production.
+- No backup/restore testing.
+- Logs either missing or too verbose; no log retention policy.
+
+5.4 Requirements Drift
+- Projects with unclear acceptance criteria expanded scope late and compromised quality.
+- Some teams implemented features not requested by stakeholders, reducing usability.
+
+6. Technical Depth Assessment
+Examiners rated projects higher when they included:
+- Clear architecture diagrams, data flow, and permission models.
+- Security checklists integrated into development milestones.
+- Evidence of deployment on a realistic server environment with documentation.
+
+7. Innovation Score Comments
+- Innovation was recognized when teams:
+  - Digitized a process with measurable improvements (time saved, error reduction)
+  - Integrated governance constraints (audit logs, retention rules)
+- Lower innovation was noted for generic CRUD applications lacking domain-specific complexity.
+
+8. Recommendations for Future Students
+- Define acceptance criteria for each major feature and link them to tests.
+- Apply a baseline security checklist early, including authorization review and input validation.
+- Provide deployment artifacts: environment variables list, database migrations, and backup instructions.
+- Conduct UAT with at least two stakeholder groups and document outcomes.
+
+9. Recommendations for Coordinators
+- Require a “deployment readiness” appendix in the final report.
+- Provide a workshop on secure web development fundamentals and common failure modes.
+
+Intended Use in FYP Insight System:
+- Helps answer questions about common web-FYP weaknesses (security/testing/deployment), evaluation expectations, and concrete recommendations for improving project quality and adoption readiness.

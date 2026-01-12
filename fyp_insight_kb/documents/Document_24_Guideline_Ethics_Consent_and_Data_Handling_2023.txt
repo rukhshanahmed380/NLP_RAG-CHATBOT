@@ -1,0 +1,93 @@
+Document ID:
+FYP-D-2023-FCI-ETH-002
+Document Title:
+Guideline: Ethics, Consent, and Data Handling for Undergraduate FYPs
+Document Type:
+Proposal Template & University Guideline
+Department / Faculty:
+Faculty of Computing & Informatics – Departmental Ethics Review Desk (DERD)
+Academic Year(s):
+2022–2023
+
+[Main Content]
+1. Purpose
+This guideline defines ethics and data handling requirements for undergraduate FYPs. It is intended to prevent common compliance issues such as collecting personal data without consent, using institutional data without authorization, or storing sensitive information insecurely.
+
+2. When Ethics Review is Required
+Ethics review is required if the project involves:
+- Any human participants (interviews, surveys, usability studies)
+- Collecting or processing personal data (names, IDs, contact details, biometrics)
+- Monitoring behavior (LMS activity, web usage, email metadata) even when anonymized
+- Recording audio/video in classrooms or labs
+- Security experiments that could impact users or systems
+
+3. Ethics Review Workflow (DERD)
+- Step 1: Supervisor preliminary screening
+  - Student submits a one-page Ethics Screening Form (DERD-ES-01) to supervisor.
+- Step 2: DERD submission
+  - Student submits: study protocol, consent form, participant information sheet, data handling statement.
+- Step 3: Review outcome
+  - Approved, Approved with conditions, or Resubmit.
+- Step 4: Recordkeeping
+  - Approval code must be cited in proposal and final report.
+
+4. Consent Requirements
+4.1 Consent Form Essentials
+Consent forms must include:
+- Purpose of study and what participation involves
+- Duration and any risks
+- Voluntary nature and right to withdraw
+- What data will be collected and how it will be used
+- Retention period and disposal method
+- Contact details for supervisor and ethics desk
+
+4.2 Withdrawal and Data Deletion
+- Projects must specify whether withdrawal allows deletion of already collected data.
+- If deletion is possible, the project must define a feasible deletion mechanism.
+
+5. Data Handling Standards
+5.1 Data Minimization
+- Collect only what is necessary to meet objectives.
+- Avoid collecting identifiers unless essential.
+
+5.2 Storage and Access Control
+- Sensitive data must be stored on approved university servers where possible.
+- Access must be role-based and limited to project team and supervisor.
+- Public repositories must not contain data, credentials, API keys, or secrets.
+
+5.3 Anonymization and Pseudonymization
+- Anonymization: remove identifiers so individuals cannot be reasonably re-identified.
+- Pseudonymization: replace identifiers with codes; mapping table must be stored separately with restricted access.
+
+5.4 Retention and Disposal
+- Retention must be justified and limited (e.g., one semester after defense for audit).
+- Disposal must be documented (secure deletion, shredding of paper forms).
+
+6. High-Risk Categories and Special Controls
+6.1 Biometric-Adjacent Data (Face, Voice)
+- Must include explicit consent; alternative participation route required where feasible.
+- Retention periods must be short; avoid storing raw media when possible.
+
+6.2 Institutional Logs (SOC, Email, LMS)
+- Requires data owner approval and may require additional confidentiality undertakings.
+- Aggregated reporting is preferred; individual-level reporting must be justified and restricted.
+
+6.3 Security Testing and Simulations
+- Scanning, phishing simulations, or exploit testing require written authorization.
+- Testing must be performed in controlled environments; no disruption to production services.
+
+7. Reporting Requirements
+Proposals and final reports must include:
+- A Data Handling Statement
+- Ethics approval code (if applicable)
+- Description of participant recruitment and consent process
+- Risks and mitigations
+
+8. Common Non-Compliance Issues (Observed)
+- Collecting survey data without consent forms.
+- Using scraped datasets with unknown permission status.
+- Storing participant data on personal devices without encryption.
+- Including identifiable screenshots or logs in reports.
+
+Intended Use in FYP Insight System:
+- Helps the system respond to questions about ethics approvals and data governance, supports supervisors in screening proposals, and guides students to produce compliant study and data handling documentation.

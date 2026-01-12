@@ -1,0 +1,89 @@
+Document ID:
+FYP-B-2022-IS-003
+Document Title:
+Supervisor and Examiner Feedback: Cybersecurity FYPs (Threat Modeling and Ethics Compliance)
+Document Type:
+Supervisor Feedback & Evaluation Report (Thematic)
+Department / Faculty:
+Department of Information Security, Faculty of Computing & Informatics
+Academic Year(s):
+2021–2022
+
+[Main Content]
+1. Context and Rationale
+Cybersecurity FYPs are evaluated not only on technical implementation but also on ethical conduct, governance approvals, and safe handling of sensitive information. This report consolidates feedback from supervisors and examiners to guide future cohorts toward compliant and academically rigorous security work.
+
+2. Coverage
+- Total security-focused projects reviewed: 19
+- Sub-domains:
+  - Security awareness tools and analytics
+  - Network monitoring and anomaly detection
+  - Web application security testing tools
+  - Secure authentication and access control prototypes
+
+3. Evaluation Criteria Emphasized
+- Threat model quality and scope definition
+- Attack surface identification and risk prioritization
+- Methodological rigor (controlled experiments, safe testing)
+- Defensive posture and mitigation alignment to findings
+- Ethics approvals, consent, and non-malicious design
+- Documentation of limitations and responsible disclosure approach
+
+4. Common Strengths
+4.1 Practical Relevance
+- Projects aligned with campus security operations were rated highly for relevance.
+- Teams that consulted SOC staff early demonstrated clearer objectives and usable outputs.
+
+4.2 Technical Implementation
+- Good adoption of secure coding practices in access control prototypes.
+- Several teams produced well-structured logging and audit trails, supporting incident investigation.
+
+4.3 Improved Reporting in Some Teams
+- Best reports included step-by-step reproduction of experiments, with clear assumptions and boundary conditions.
+
+5. Common Weaknesses
+5.1 Weak or Missing Threat Models
+- Students frequently described “security” as a feature rather than a structured threat context.
+- Threat actors, capabilities, and assets were not clearly defined.
+- Risk assessments were often absent or reduced to generic lists.
+
+5.2 Ethical Non-Compliance Risks
+- In some proposals, simulated attacks could have impacted production systems.
+- Lack of written approvals for scanning or email simulation activities.
+- Inadequate consent procedures when human subjects were involved (awareness surveys, phishing simulations).
+
+5.3 Over-Reliance on Tools Without Analysis
+- Teams used scanners and generated reports but did not validate findings or propose mitigations.
+- False positives were not discussed; results were presented as “confirmed vulnerabilities” without verification.
+
+5.4 Limited Validation
+- Few projects measured security outcomes objectively (e.g., reduction in risky behavior, improved detection accuracy).
+- Usability and operational constraints for SOC adoption were often ignored.
+
+6. Technical Depth Assessment
+Examiners consistently preferred:
+- Structured threat modeling (assets, threats, mitigations) with traceable design decisions.
+- Controlled, safe experimentation in lab environments.
+- Clear separation between test and production; documented rollback plans.
+
+7. Innovation Score Comments
+- High innovation was attributed to:
+  - Novel governance-aware platforms enabling safe security training
+  - Institution-tailored risk analytics with interpretability for analysts
+- Low innovation was associated with:
+  - Generic “intrusion detection” projects lacking campus context
+  - Simple tool wrappers with minimal methodological contribution
+
+8. Recommendations for Future Students
+- Secure written approvals early for any activity involving scanning, email, or user studies.
+- Include a threat model as a first-class artifact; update it as scope changes.
+- Validate findings: reproduce vulnerabilities in controlled settings and propose mitigations.
+- Document an ethical safety plan: scope boundaries, non-destructive testing, and data retention.
+- Include operational considerations: false positives, analyst workload, and maintainability.
+
+9. Recommendations for Department and FYP Committee
+- Introduce an “Ethics and Safety Gate” at proposal approval, especially for offensive-security-adjacent projects.
+- Provide a standardized threat modeling template and training session.
+
+Intended Use in FYP Insight System:
+- Supports queries about cybersecurity FYP expectations, recurring deficiencies in threat modeling/ethics, and recommended governance steps for secure project execution.

@@ -1,0 +1,94 @@
+Document ID:
+FYP-A-2019-EE-031
+Document Title:
+Final Year Project Summary: IoT-Based Energy Monitoring for Laboratory Equipment Scheduling
+Document Type:
+FYP Project Summary (Archived Report Extract)
+Department / Faculty:
+Department of Electrical Engineering (Computing Track), Faculty of Engineering
+Academic Year(s):
+2018–2019
+
+[Main Content]
+1. Project Identification
+- Registered Title (FYP-01): “IoT-Based Energy Monitoring for Laboratory Equipment Scheduling”
+- Student Team: 4 members (BSEE)
+- Supervisor: Engr. M. Farooq (Senior Lecturer, Embedded Systems)
+- Client Unit: Facilities Management Directorate (FMD)
+
+2. Domain and Institutional Context
+Laboratory spaces in engineering departments reported high electricity consumption due to equipment left powered on outside scheduled lab sessions. FMD requested a low-cost monitoring system to identify equipment usage patterns and to inform scheduling adjustments.
+
+3. Problem Statement
+- Capture equipment-level energy usage data and correlate it with lab timetables.
+- Provide dashboards for FMD and departmental lab in-charges.
+- Operate safely in labs with minimal disruption and compliance with electrical safety guidelines.
+
+4. Methodology
+- Field study:
+  - Survey of 18 lab rooms; inventory of high-consumption equipment (power supplies, oscilloscopes, workstations)
+  - Stakeholder mapping: lab in-charges, timetable office, facilities engineers
+- Hardware design:
+  - Non-invasive current sensors installed on equipment power lines
+  - Microcontroller-based data acquisition nodes with Wi‑Fi uplink
+- Data pipeline:
+  - Periodic sampling, edge smoothing, and event detection (ON/OFF transitions)
+  - Server ingestion and time-series storage
+- Evaluation:
+  - Validation against handheld clamp meters for accuracy
+  - Pilot deployments in two labs for 6 weeks
+
+5. Tools and Technologies
+- Hardware: microcontrollers (ESP-class), current transformers, safety-rated enclosures
+- Backend: time-series DB + REST ingestion API
+- Dashboard: web-based charts with per-room and per-device reporting
+- Integration: timetable export from academic scheduling office in CSV format
+
+6. Outcomes and Deliverables
+- Measurement accuracy:
+  - Average deviation from reference meter: ±4.8% under typical loads
+- Operational outcomes:
+  - Identified consistent overnight power draw from idle workstations
+  - FMD implemented revised shutdown checklist; estimated reduction of wasted consumption in pilot labs
+- Deliverables:
+  - Installation guide with safety checklist (FMD sign-off)
+  - Maintenance schedule and calibration procedure
+
+7. Limitations
+- Network dependency: Wi‑Fi coverage issues in basement labs affected data completeness.
+- Device attribution: shared power strips reduced ability to attribute consumption to individual devices.
+- Tamper risk: sensors could be disconnected; limited physical security controls.
+- Scheduling correlation: timetable changes were sometimes not updated promptly, reducing accuracy of “out-of-schedule usage” detection.
+
+8. Supervisor Remarks (Extract)
+- Technical depth: Solid embedded implementation and validation discipline.
+- Innovation: Practical rather than novel; strong alignment to a real campus need.
+- Reporting: Good hardware documentation; should strengthen discussion on sustainability metrics and cost-benefit analysis.
+- Recommendation: Extend to automatic alerting and explore integration with smart plugs for controlled shutdown, subject to safety approvals.
+
+9. Safety and Installation Governance
+- Installation was performed under supervision of FMD technical staff.
+- Safety checklist included:
+  - enclosure rating confirmation and cable strain relief
+  - sensor placement verification to avoid heat and water exposure
+  - labeling of nodes with contact details for maintenance
+- Any modifications to lab wiring were explicitly prohibited; only non-invasive sensors were permitted.
+
+10. Data Reporting and Interpretation Notes
+- Reports generated:
+  - per-room daily consumption summary
+  - “out-of-schedule usage” events using timetable exports
+  - device utilization distribution (peak hours and idle draw)
+- Interpretation limitations:
+  - shared power strips reduced granularity and required manual mapping.
+  - occasional timetable export delays caused false “out-of-schedule” events.
+
+11. Maintenance and Handover Deliverables
+- Calibration procedure documented for semester-start checks.
+- Node health monitoring recommended (battery/uptime and missing-data alerts).
+- Archival package included:
+  - firmware source, wiring diagrams, BOM, and installation guide
+  - pilot dataset snapshots and dashboard configuration
+
+Intended Use in FYP Insight System:
+- Supports retrieval for IoT/embedded FYPs, campus facilities projects, validation methodologies, and deployment constraints in real lab environments.

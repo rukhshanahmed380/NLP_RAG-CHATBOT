@@ -1,0 +1,69 @@
+Document ID:
+FYP-C-2021-CS-012
+Document Title:
+Assessment Guideline: Innovation and Research Contribution in Computing FYPs
+Document Type:
+FYP Rubric & Assessment Guideline
+Department / Faculty:
+Department of Computer Science – FYP Panel Calibration Note
+Academic Year(s):
+2020–2021
+
+[Main Content]
+1. Purpose
+This guideline supports examiners and supervisors in assessing “innovation” and “research contribution” consistently across Final Year Projects. It clarifies what constitutes a strong contribution in undergraduate work and distinguishes innovation from feature quantity or use of fashionable tools.
+
+2. Definitions (Operational)
+- Innovation: demonstrable novelty in problem framing, method, integration, or validated impact, relative to the institutional context and prior departmental projects.
+- Research contribution: evidence-based reasoning and experimentation that extends beyond straightforward implementation, including comparative analysis, evaluation design, and reflective discussion.
+
+3. Where Innovation May Occur
+A. Problem and Scope Innovation
+- Addressing a genuine stakeholder pain point not previously solved in the department.
+- Reframing an existing problem to meet governance, privacy, or resource constraints.
+
+B. Methodological Innovation
+- Introducing a justified approach that improves results over a baseline.
+- Combining methods (e.g., retrieval + rule-based guardrails) with documented trade-offs.
+
+C. System and Workflow Innovation
+- Integrating into institutional processes with approvals, audit logs, and role separation.
+- Designing operational workflows (review queues, escalation paths) validated with staff.
+
+D. Evaluation Innovation
+- Creating a robust evaluation protocol, including baselines, ablations, and stakeholder acceptance criteria.
+
+4. Common Misinterpretations to Avoid
+- “Using AI” is not, by itself, innovation. Innovation requires measurable improvement or novel adaptation.
+- “More features” is not innovation unless features are tied to objectives and validated.
+- Re-implementing a standard application (e-commerce, generic chat) with a new UI is typically low innovation.
+
+5. Evidence Required to Claim Innovation
+- Baseline comparison:
+  - Prior approach, manual workflow, or standard model must be described.
+  - Metrics and test method must be stated.
+- Contextual justification:
+  - Why this approach fits constraints (privacy, compute, staffing, timeline).
+- Impact validation:
+  - Pilot results, user testing, or operational metrics where feasible.
+
+6. Scoring Guidance (Suggested)
+For panels that separately score innovation (0–10):
+- 9–10 (Exceptional): clear novelty + strong evaluation evidence + contextual impact.
+- 6–8 (Good): some novelty + reasonable evaluation, limited impact evidence.
+- 3–5 (Basic): minor novelty (integration/UX) without strong evaluation.
+- 0–2 (Low): generic replication; unsubstantiated claims.
+
+7. Examples of Strong Undergraduate Contributions
+- Governance-aware systems: a workflow tool with validated auditability and role separation.
+- Evaluation-first ML: transparent models with leakage checks, baselines, and interpretability, tied to an institutional question.
+- Security with ethics: safe testing protocol, approvals, and evidence-based mitigations.
+
+8. Examiner Prompts for Viva
+- What baseline did you compare against, and why?
+- Which assumptions could fail, and how would you detect failure?
+- What trade-off did you consciously accept (accuracy vs interpretability, privacy vs utility)?
+- If deployed for one semester, what operational issues would arise?
+
+Intended Use in FYP Insight System:
+- Helps answer “What counts as innovation?” and guides students and supervisors in designing contributions that are measurable, defensible, and aligned with departmental expectations.

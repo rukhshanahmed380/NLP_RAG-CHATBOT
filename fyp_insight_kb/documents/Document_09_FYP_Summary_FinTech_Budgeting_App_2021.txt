@@ -1,0 +1,65 @@
+Document ID:
+FYP-A-2021-BIS-005
+Document Title:
+Final Year Project Summary: Personal Budgeting and Fee Planning App for Students (FinTech Track)
+Document Type:
+FYP Project Summary (Archived Report Extract)
+Department / Faculty:
+Department of Business Information Systems, Faculty of Management & Computing
+Academic Year(s):
+2020–2021
+
+[Main Content]
+1. Project Identification
+- Registered Title (FYP-01): “Personal Budgeting and Fee Planning App for Students”
+- Student Team: 3 members (BSBIS)
+- Supervisor: Dr. L. Noreen (Information Systems, FinTech)
+- Stakeholder: Student Financial Aid Office (SFAO)
+
+2. Domain and Institutional Context
+Many students reported difficulty managing semester fee schedules, installments, and daily expenses. SFAO observed recurring late-payment cases leading to registration blocks. The project aimed to support financial planning with built-in fee calendar awareness while avoiding access to confidential billing data.
+
+3. Problem Statement
+- Develop a budgeting app tailored to student fee cycles.
+- Provide reminders for due dates, installment milestones, and scholarship disbursement expectations.
+- Enable voluntary expense tracking and category analysis without collecting sensitive banking credentials.
+
+4. Methodology
+- Needs assessment:
+  - Focus groups with students from three faculties
+  - Consultation with SFAO regarding fee calendar and penalty rules
+- Design and implementation:
+  - Fee schedule module populated from publicly available academic calendar and finance office notices
+  - Budget planner using envelope method and user-set goals
+  - Notifications for upcoming deadlines and recommended savings targets
+- Evaluation:
+  - 6-week pilot with 80 students; usability surveys and feature usage analytics
+
+5. Tools and Technologies
+- Mobile app: cross-platform framework
+- Storage: local encrypted database on device; optional cloud sync to campus account
+- Security: no banking integration; PIN/biometric lock for app access
+- Reporting: export summaries for personal use; no sharing to SFAO by default
+
+6. Outcomes and Deliverables
+- Pilot findings:
+  - High adoption of fee reminders and installment planning
+  - Moderate use of daily expense logging; users preferred weekly summaries
+- Deliverables:
+  - Finance calendar configuration panel for annual updates
+  - Usability report with recommendations for reducing data entry burden
+
+7. Limitations
+- No direct billing integration: users manually entered fee amounts and payments.
+- Behavioral dependency: budgeting success depends on consistent user engagement.
+- Scholarship variation: schedules differed across programs; the app used approximate timelines.
+- Privacy: although data stayed on device, users requested clearer explanations of what is stored and how.
+
+8. Supervisor Remarks (Extract)
+- Technical depth: Appropriate for BIS; strong alignment to stakeholder constraints and privacy-by-design.
+- Innovation: Moderate; value lies in tailoring budgeting to institutional fee cycles.
+- Documentation: Good requirements traceability; should strengthen evaluation with longer-term outcomes.
+- Recommendation: Incorporate optional integration with campus billing APIs only if a formal data-sharing agreement is approved; add accessibility improvements and multilingual support.
+
+Intended Use in FYP Insight System:
+- Supports retrieval for FinTech/IS FYPs, privacy constraints in student apps, and institution-specific fee calendar integration patterns.

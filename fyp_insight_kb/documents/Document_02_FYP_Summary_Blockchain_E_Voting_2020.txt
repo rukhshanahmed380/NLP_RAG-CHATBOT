@@ -1,0 +1,102 @@
+Document ID:
+FYP-A-2020-SE-022
+Document Title:
+Final Year Project Summary: Permissioned Blockchain-Based Student Society E‑Voting
+Document Type:
+FYP Project Summary (Archived Report Extract)
+Department / Faculty:
+Department of Software Engineering, Faculty of Computing & Informatics
+Academic Year(s):
+2019–2020
+
+[Main Content]
+1. Project Identification
+- Registered Title (FYP-01): “Permissioned Blockchain-Based Student Society E‑Voting”
+- Student Team: 3 members (BSSE)
+- Supervisor: Engr. A. Tariq (Assistant Professor, Distributed Systems)
+- Stakeholder: Office of Student Life (OSL) and two registered student societies
+
+2. Domain and Institutional Context
+The university conducted annual student society elections using paper ballots, requiring manual verification against membership lists. Complaints included delayed results, unclear audit trails, and disputes over counting. The institution required any electronic alternative to preserve voter privacy while enabling election audits by authorized committees.
+
+3. Problem Statement
+- Build an auditable, tamper-evident e-voting system suitable for limited-scale elections.
+- Ensure eligibility enforcement using university membership records.
+- Provide verifiable counts without exposing individual votes.
+- Operate within campus network; external hosting not permitted.
+
+4. Methodology
+- Requirements analysis:
+  - Election workflow mapping: nomination, voter verification, ballot casting, counting, dispute resolution
+  - Governance constraints: OSL oversight, read-only audit access for Election Committee
+- System design:
+  - Permissioned ledger with nodes hosted by OSL, Registrar’s Office, and IT Services
+  - Smart contract defining election phases and allowed actions
+  - Identity layer integrated with campus SSO for eligibility verification
+- Privacy approach:
+  - Ballot encryption at client-side; ledger stores encrypted payload + metadata
+  - Separate key escrow managed by OSL for emergency recounts
+- Testing and evaluation:
+  - Load testing with simulated voters (up to 2,500 accounts)
+  - Attack scenarios: replay attempts, duplicate voting, unauthorized node writes
+
+5. Tools and Technologies
+- Ledger framework: permissioned blockchain toolkit (PBFT-style consensus)
+- Smart contracts: language provided by the ledger framework
+- Backend services: Node.js API gateway; role-based access control
+- Database: PostgreSQL for membership snapshots and election configuration
+- Front-end: Web portal with accessibility checks for mobile devices
+
+6. Outcomes and Deliverables
+- Functional deliverables:
+  - Election setup module (candidate list, positions, eligibility rules)
+  - Voting portal with ballot preview and confirmation receipt
+  - Auditor dashboard showing block history, election phase changes, and node status
+- Pilot results:
+  - Election completion time: reduced from multi-day manual process to same-day publication
+  - Integrity: no successful duplicate voting during test scenarios
+  - Staff feedback: improved transparency due to immutable log of phase transitions
+
+7. Limitations
+- Usability gap: voters required a stable connection; limited offline tolerance.
+- Key management complexity: escrow procedures were documented but not formally approved by university legal counsel.
+- Scope constraint: system validated for society elections only; not approved for academic governance or high-stakes elections.
+- Performance trade-off: PBFT consensus overhead increased latency during peak vote casting.
+
+8. Supervisor Remarks (Extract)
+- Technical depth: Good engineering work in integrating identity, consensus, and auditing.
+- Innovation: Adequate; strongest contribution was governance modeling aligned to institutional process.
+- Documentation: The threat model was strong; however, the privacy claims need stronger formal justification.
+- Recommendation: Future cohorts should explore end-to-end verifiable voting (e.g., cryptographic proofs) and simplify key management with formal policy endorsement by the university election committee.
+
+9. Governance and Audit Controls (Institutional Alignment)
+- Roles and responsibilities:
+  - Election Administrator (OSL): configures election, publishes candidate list, opens/closes voting.
+  - Election Committee (auditors): read-only access to ledger explorer and event history.
+  - IT Services: node uptime monitoring and backup of election configuration (not ballots).
+- Audit trail requirements satisfied:
+  - Immutable record of phase transitions (nomination, verification, voting, counting).
+  - Recorded membership snapshot hash used for eligibility verification.
+  - Node event logs retained per IT Services operational policy.
+
+10. Security Assessment Summary (Panel Notes)
+- Threats considered:
+  - Duplicate voting, replay of ballot submission, unauthorized admin changes.
+  - Node compromise leading to unauthorized writes.
+- Mitigations implemented:
+  - Transaction nonces and signature checks.
+  - Permissioned access lists for node write operations.
+  - Multi-party hosting of nodes to reduce single-owner control.
+- Residual risks:
+  - Key escrow governance not fully formalized in university policy.
+  - Client device compromise not addressed beyond session management.
+
+11. Deployment and Archiving Notes
+- Deployment target: campus private network with restricted inbound access.
+- Archival package included:
+  - smart contract code, configuration templates, and a sanitized test dataset
+  - election workflow manual aligned to OSL process
+  - auditor dashboard screenshots and replayable test scripts
+
+Intended Use in FYP Insight System:
+- Supports retrieval for blockchain-themed FYPs, election audit requirements, security trade-offs, and governance-aligned system design.

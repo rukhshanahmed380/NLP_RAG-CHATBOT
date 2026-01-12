@@ -1,0 +1,66 @@
+Document ID:
+FYP-A-2020-IT-011
+Document Title:
+Final Year Project Summary: Campus Medical Center Appointment and Queue Management Portal
+Document Type:
+FYP Project Summary (Archived Report Extract)
+Department / Faculty:
+Department of Information Technology, Faculty of Computing & Informatics
+Academic Year(s):
+2019–2020
+
+[Main Content]
+1. Project Identification
+- Registered Title (FYP-01): “Campus Medical Center Appointment and Queue Management Portal”
+- Student Team: 3 members (BSIT)
+- Supervisor: Ms. H. Zainab (Lecturer, Web Systems)
+- Client: University Medical Center (UMC)
+
+2. Domain and Institutional Context
+The UMC operated walk-in services with a paper-based queue and manual appointment notes. During influenza season, the waiting area became congested, and staff were unable to provide predictable wait times. The administration requested a web-based portal accessible via student intranet and staff desktops.
+
+3. Problem Statement
+- Develop a portal to allow students and staff to request appointments, receive queue tokens, and get estimated wait times.
+- Provide staff dashboard for triage categories and clinic schedules.
+- Enforce confidentiality: medical reasons and notes must be restricted to clinical staff only.
+
+4. Methodology
+- Process mapping:
+  - Observed clinic workflow (registration, triage, consultation, pharmacy)
+  - Identified bottlenecks: repeated form filling, lost paper tokens
+- System design:
+  - Appointment request module with time slots and triage category selection
+  - Live queue with token number display for waiting area screens
+  - Staff dashboard for rescheduling, no-show tagging, and daily reports
+- Validation:
+  - User acceptance testing with clinic staff over two weeks
+  - Accessibility checks for mobile access on campus Wi‑Fi
+
+5. Tools and Technologies
+- Backend: PHP framework (MVC), REST endpoints for live queue
+- Database: MySQL with encrypted fields for clinical notes
+- Authentication: SSO integration for students; separate staff accounts with MFA
+- Deployment: on-campus server maintained by IT Services
+
+6. Outcomes and Deliverables
+- Operational improvements:
+  - Reduced repeated registration steps through pre-filled student profile data
+  - Improved waiting room flow with predictable token visibility
+- Reports:
+  - Daily patient volume summary and peak-hour charts
+  - No-show tracking to adjust appointment policies
+
+7. Limitations
+- Integration scope: pharmacy inventory and billing modules were out of scope.
+- Estimation accuracy: wait-time estimates depended on staff input and average consultation durations.
+- Data governance: clinical retention policies existed but were not fully encoded into automated purge rules.
+- Change management: staff training was required to ensure consistent triage usage.
+
+8. Supervisor Remarks (Extract)
+- Technical depth: Good full-stack implementation with attention to confidentiality.
+- Innovation: Limited; value lies in digitizing a real campus process.
+- Documentation: Strong user manuals; should improve database security discussion and backup/restore procedures.
+- Recommendation: Add HL7-style interoperability considerations if future integration with external health systems is planned; formalize retention schedules with UMC administration.
+
+Intended Use in FYP Insight System:
+- Supports retrieval for web systems FYPs, process digitization, access control patterns, and requirements-to-delivery alignment in campus services.

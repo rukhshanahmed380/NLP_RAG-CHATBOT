@@ -1,0 +1,68 @@
+Document ID:
+FYP-A-2024-IS-021
+Document Title:
+Final Year Project Summary: Network Traffic Anomaly Detection for Campus SOC Triage
+Document Type:
+FYP Project Summary (Archived Report Extract)
+Department / Faculty:
+Department of Information Security, Faculty of Computing & Informatics
+Academic Year(s):
+2023–2024
+
+[Main Content]
+1. Project Identification
+- Registered Title (FYP-01): “Network Traffic Anomaly Detection for Campus SOC Triage”
+- Student Team: 2 members (BS Information Security)
+- Supervisor: Dr. K. Javed (Assistant Professor, Security Analytics)
+- Partner Unit: Security Operations Center (SOC), IT Services
+
+2. Domain and Institutional Context
+The campus SOC monitored firewall and NetFlow logs, but alert fatigue limited response effectiveness. Many alerts were signature-based with poor contextualization. The SOC requested a prototype system to highlight anomalous network behaviors for analyst triage, focusing on internal lateral movement and unusual outbound patterns.
+
+3. Problem Statement
+- Develop an anomaly detection pipeline for network flow data within campus constraints.
+- Provide analyst-facing explanations: which features and time windows triggered alerts.
+- Ensure the system does not store payload data and respects network monitoring governance.
+
+4. Methodology
+- Data collection:
+  - NetFlow records from core switches over 8 weeks; anonymized IPs with consistent mapping
+  - SOC-labeled incidents used as reference points (limited ground truth)
+- Feature engineering:
+  - Per-host baselines: typical destination ports, byte/packet ratios, unique destinations per hour
+  - Time-of-day normalization to handle lab vs dorm usage patterns
+- Models:
+  - Isolation Forest baseline; comparison with autoencoder on aggregated sequences
+  - Alert scoring and threshold tuning with SOC feedback sessions
+- Evaluation:
+  - Analyst review: 200 sampled alerts categorized as useful/benign/unclear
+  - Metrics: alert volume reduction potential and false-positive rates
+
+5. Tools and Technologies
+- Pipeline: Python, scheduled batch jobs on SOC internal server
+- Storage: columnar storage for flow features; retention per SOC policy
+- Dashboard: web UI showing anomalies, feature contributions, and historical context
+- Security: access restricted to SOC analyst group; audit logging enabled
+
+6. Outcomes and Deliverables
+- Operational findings:
+  - Detected unusual outbound DNS patterns and repeated failed connections suggesting misconfiguration and potential scanning
+  - SOC reported improved triage when baseline comparisons were displayed
+- Metrics (prototype):
+  - Analyst-rated “useful” alerts: 34% (higher than signature alert baseline reported by SOC)
+  - Potential reduction in daily alert volume when applying thresholds
+
+7. Limitations
+- Limited labeled incidents: evaluation relied heavily on analyst judgment.
+- Anonymization impact: some contextual linking to asset inventory was reduced.
+- Seasonality: semester events (exam periods) shifted baselines and increased false positives.
+- Real-time constraints: system operated in near-batch mode rather than streaming.
+
+8. Supervisor Remarks (Extract)
+- Technical depth: Good applied security analytics; strong emphasis on interpretability and SOC workflow.
+- Innovation: Applied; novelty is baseline modeling per campus context.
+- Writing: Threat context described well; recommended to add model monitoring and drift handling.
+- Recommendation: Future work should integrate asset inventory metadata under governance approvals and explore streaming detection with careful performance tuning.
+
+Intended Use in FYP Insight System:
+- Supports retrieval for security analytics FYPs, SOC-aligned evaluation, anomaly detection limitations, and governance considerations for network monitoring data.

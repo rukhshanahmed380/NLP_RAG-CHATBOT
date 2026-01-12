@@ -1,0 +1,90 @@
+Document ID:
+FYP-D-2024-FCI-AIML-003
+Document Title:
+Guideline: AI/ML FYP Proposals – Dataset Usage, Evaluation Standards, and Governance Requirements
+Document Type:
+Proposal Template & University Guideline
+Department / Faculty:
+Faculty of Computing & Informatics – AI/ML Track Coordination
+Academic Year(s):
+2023–2024
+
+[Main Content]
+1. Purpose
+This guideline defines minimum proposal requirements for projects that use Machine Learning, Natural Language Processing, Computer Vision, or other AI methods. It addresses recurring deficiencies observed at proposal defenses, especially around dataset governance and weak evaluation plans.
+
+2. Applicability
+Applies to any FYP proposal that includes one or more of the following:
+- Training or fine-tuning predictive models
+- Using institutional logs (LMS, network, email metadata, helpdesk tickets)
+- Using images/video, audio, or biometric-adjacent signals
+- Retrieval-based systems where data is chunked, embedded, and searched
+
+3. Mandatory Proposal Sections (AI/ML Track)
+3.1 Dataset Statement (Required)
+A proposal must include a Dataset Statement with:
+- Dataset name/description and intended use
+- Source and collection method (institutional system export, surveys, sensors, third-party dataset)
+- Permission status (data owner approval; ethics review requirement)
+- Data fields and sensitivity classification (IDs, timestamps, personal data)
+- Anonymization/pseudonymization plan
+- Storage location and access control roles
+- Retention period and disposal method
+
+3.2 Modeling Plan
+- Baseline model(s): at least one simple baseline must be defined.
+- Candidate model(s): proposed methods and justification (why this class of model fits constraints).
+- Feature plan: what features will be used and why they are valid.
+- Leakage avoidance plan: split strategy and grouping assumptions.
+
+3.3 Evaluation Protocol
+Proposals must specify:
+- Metrics appropriate to the task (e.g., PR-AUC for imbalanced classification; calibration for risk scores).
+- Baselines and comparative experiments.
+- Ablation or sensitivity checks (at least one) to show contribution of components.
+- Reproducibility: fixed seeds, environment capture, and a single evaluation script.
+
+4. Dataset Usage Rules
+4.1 Institutional Data
+- Access requires a written approval from the data owner unit (e.g., LMS Admin, SOC, Student Affairs).
+- Export must follow the principle of minimization: only fields required for objectives.
+- Raw identifiers must not be included in student-owned devices or public repositories.
+
+4.2 Third-Party Datasets
+- Proposals must document the dataset’s permission and intended academic use.
+- If the dataset contains personal data, teams must show evidence of lawful collection and permitted use.
+- Where licensing details are unclear, proposals must include a contingency plan (alternative dataset or synthetic data approach).
+
+4.3 Human-Subject Data Collection
+- Surveys, interviews, recordings, or any data from participants require ethics desk clearance.
+- Consent forms must explicitly state retention and withdrawal procedures.
+
+5. Model Reporting Standards
+Final reports are expected to include:
+- Dataset description with counts, class distribution, preprocessing steps
+- Split strategy and leakage controls
+- Baseline results and justification of improvements
+- Error analysis: representative failure cases
+- Limitations: scope boundaries and operational constraints
+- If deployed: monitoring plan (drift, retraining triggers)
+
+6. AI Safety and Misuse Prevention (Institutional Requirement)
+For systems that generate content or recommendations:
+- Define “do-not-answer” categories (sensitive policy, personal records, medical/legal advice within campus limits).
+- Include citation or traceability requirements where responses depend on documents.
+- Provide an escalation path: when to refer to a human office.
+
+7. Common Proposal Rejections (Observed)
+- “AI-based” projects without dataset source, permission, or evaluation plan.
+- Missing baseline; only one model proposed with no comparison.
+- Undefined metrics (“high accuracy”) without thresholds.
+- Using scraped or sensitive data with no approvals.
+
+8. Recommended Minimum Deliverables for AI/ML FYPs
+- Dataset Statement and approvals
+- Baseline + model evaluation scripts
+- Reproducible pipeline (data → training → evaluation)
+- Model card summary (purpose, limitations, ethical considerations)
+
+Intended Use in FYP Insight System:
+- Helps the system answer AI/ML proposal expectation questions, supports compliant dataset handling, and provides concrete evaluation standards to improve proposal acceptance and final project quality.
