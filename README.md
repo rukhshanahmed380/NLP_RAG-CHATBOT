@@ -1,6 +1,5 @@
 # FYP Insight System
 
-A Retrieval-Augmented Generation (RAG) chatbot for Final Year Project (FYP) guidance, built with Gradio and OpenAI.
 
 ## 🎯 Overview
 
