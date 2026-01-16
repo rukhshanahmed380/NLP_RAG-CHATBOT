@@ -29,12 +29,18 @@ def chunk_document(
     *,
     document_file: str,
     raw_text: str,
+    document_id: str,
+    document_title: str,
     chunk_size_chars: int,
     chunk_overlap_chars: int,
 ) -> list[Chunk]:
-    document_id = _extract_header_value(raw_text, "Document ID:") or "UNKNOWN"
-    document_title = _extract_header_value(raw_text, "Document Title:") or "Untitled"
-
+    """Split document text into overlapping chunks with metadata.
+    
+    For PDFs with 20-30 pages, uses intelligent chunking with:
+    - Larger chunk sizes to maintain context
+    - Semantic boundary detection (paragraph breaks)
+    - Page marker preservation
+    """
     text = raw_text.strip()
     if not text:
         return []
@@ -45,9 +51,25 @@ def chunk_document(
 
     while start < len(text):
         end = min(start + chunk_size_chars, len(text))
+        
+        # If not at the end, try to break at a paragraph or sentence boundary
+        if end < len(text):
+            # Look for paragraph break within last 200 chars
+            search_start = max(start, end - 200)
+            para_break = text.rfind('\n\n', search_start, end)
+            if para_break > start:
+                end = para_break + 2  # Include the newlines
+            else:
+                # Look for sentence break (. ! ?) followed by space
+                for punct in ['. ', '! ', '? ', '.\n', '!\n', '?\n']:
+                    sent_break = text.rfind(punct, search_start, end)
+                    if sent_break > start:
+                        end = sent_break + len(punct)
+                        break
+        
         chunk_text = text[start:end].strip()
 
-        if chunk_text:
+        if chunk_text and len(chunk_text) > 50:  # Skip tiny chunks
             chunk_id = f"{document_id}::chunk_{chunk_index:04d}"
             chunks.append(
                 Chunk(
@@ -58,11 +80,12 @@ def chunk_document(
                     text=chunk_text,
                 )
             )
+            chunk_index += 1
 
         if end >= len(text):
             break
 
-        start = max(0, end - chunk_overlap_chars)
-        chunk_index += 1
+        # Use overlap, but ensure we move forward
+        start = max(start + 1, end - chunk_overlap_chars)
 
     return chunks

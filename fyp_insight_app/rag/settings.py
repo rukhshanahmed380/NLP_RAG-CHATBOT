@@ -40,7 +40,7 @@ def load_settings() -> Settings:
         openai_api_key=api_key,
         openai_chat_model=os.getenv("OPENAI_CHAT_MODEL", "gpt-4o-mini"),
         openai_embed_model=os.getenv("OPENAI_EMBED_MODEL", "text-embedding-3-small"),
-        chunk_size_chars=int(os.getenv("FYP_CHUNK_SIZE_CHARS", "1400")),
-        chunk_overlap_chars=int(os.getenv("FYP_CHUNK_OVERLAP_CHARS", "200")),
-        top_k=int(os.getenv("FYP_TOP_K", "5")),
+        chunk_size_chars=int(os.getenv("FYP_CHUNK_SIZE_CHARS", "2000")),  # Increased for large PDFs
+        chunk_overlap_chars=int(os.getenv("FYP_CHUNK_OVERLAP_CHARS", "400")),  # More overlap for context
+        top_k=int(os.getenv("FYP_TOP_K", "8")),  # Retrieve more chunks for large documents
     )

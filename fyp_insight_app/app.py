@@ -111,6 +111,7 @@ custom_css = """
 }
 """
 
+# Gradio 6.x compatible setup
 with gr.Blocks(fill_height=True) as demo:
     with gr.Column(elem_id="main-container"):
         with gr.Row(elem_id="title-bar"):
@@ -140,4 +141,4 @@ with gr.Blocks(fill_height=True) as demo:
     clear.click(lambda: [], None, chatbot)
 
 if __name__ == "__main__":
-    demo.launch(css=custom_css)
+    demo.launch(css=custom_css, theme=gr.themes.Soft(primary_hue="slate", neutral_hue="slate"))

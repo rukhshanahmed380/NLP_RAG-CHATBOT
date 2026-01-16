@@ -5,14 +5,81 @@ from pathlib import Path
 
 import faiss
 from openai import OpenAI
+from pypdf import PdfReader
 
 from .chunking import chunk_document
 from .index_store import save_index, to_faiss_matrix
 from .settings import load_settings
 
 
-def _read_text_file(path: Path) -> str:
-    return path.read_text(encoding="utf-8", errors="replace")
+def _clean_text(text: str) -> str:
+    """Clean extracted text by removing extra whitespace and common artifacts."""
+    import re
+    # Remove excessive whitespace
+    text = re.sub(r'\s+', ' ', text)
+    # Remove common PDF artifacts
+    text = re.sub(r'\x00', '', text)  # Null bytes
+    text = re.sub(r'[\u200b-\u200f\ufeff]', '', text)  # Zero-width spaces
+    return text.strip()
+
+
+def _extract_pdf_metadata(reader: PdfReader, filename: str) -> tuple[str, str]:
+    """Extract document ID and title from PDF metadata or filename."""
+    # Try to get metadata from PDF
+    metadata = reader.metadata
+    title = ""
+    if metadata and metadata.title:
+        title = str(metadata.title).strip()
+    
+    # Fallback: Use filename for both ID and title
+    if not title:
+        title = filename.replace(".pdf", "").replace("_", " ").strip()
+    
+    # Generate document ID from filename
+    doc_id = filename.replace(".pdf", "").replace(" ", "-").replace("_", "-")
+    
+    return doc_id, title
+
+
+def _read_pdf_file(path: Path) -> tuple[str, str, str]:
+    """Extract text and metadata from all pages of a PDF file.
+    
+    Returns:
+        tuple: (full_text, document_id, document_title)
+    """
+    try:
+        reader = PdfReader(path)
+        if not reader.pages:
+            print(f"Warning: {path.name} has no pages")
+            return "", "", ""
+        
+        # Extract metadata
+        doc_id, doc_title = _extract_pdf_metadata(reader, path.name)
+        
+        # Extract text from all pages
+        pages_text = []
+        for page_num, page in enumerate(reader.pages, start=1):
+            try:
+                text = page.extract_text()
+                if text and len(text.strip()) > 50:  # Skip nearly empty pages
+                    cleaned = _clean_text(text)
+                    if cleaned:
+                        # Add page marker for better context
+                        pages_text.append(f"[Page {page_num}]\n{cleaned}")
+            except Exception as e:
+                print(f"  Warning: Failed to extract page {page_num}: {e}")
+                continue
+        
+        if not pages_text:
+            print(f"Warning: No text extracted from {path.name}")
+            return "", "", ""
+        
+        full_text = "\n\n".join(pages_text)
+        return full_text, doc_id, doc_title
+        
+    except Exception as e:
+        print(f"Error: Failed to read {path.name}: {e}")
+        return "", "", ""
 
 
 def build_index() -> None:
@@ -34,16 +101,28 @@ def build_index() -> None:
     client = OpenAI(api_key=settings.openai_api_key)
 
     all_chunks = []
-    for file_path in sorted(settings.documents_dir.glob("*.txt")):
-        raw = _read_text_file(file_path)
+    for file_path in sorted(settings.documents_dir.glob("*.pdf")):
+        print(f"Processing: {file_path.name}")
+        raw_text, doc_id, doc_title = _read_pdf_file(file_path)
+        if not raw_text:
+            print(f"  Skipped (empty or failed to read)")
+            continue
+        
+        print(f"  Document: {doc_title} (ID: {doc_id})")
+        print(f"  Text length: {len(raw_text)} characters")
+        
+        chunks_before = len(all_chunks)
         all_chunks.extend(
             chunk_document(
                 document_file=file_path.name,
-                raw_text=raw,
+                raw_text=raw_text,
+                document_id=doc_id,
+                document_title=doc_title,
                 chunk_size_chars=settings.chunk_size_chars,
                 chunk_overlap_chars=settings.chunk_overlap_chars,
             )
         )
+        print(f"  Extracted {len(all_chunks) - chunks_before} chunks from this PDF")
 
     if not all_chunks:
         raise RuntimeError("No chunks produced. Check that documents are non-empty.")
