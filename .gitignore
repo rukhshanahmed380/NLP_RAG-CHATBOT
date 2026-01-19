@@ -33,3 +33,6 @@ fyp_insight_app/index/
 # Gradio
 gradio_cached_examples/
 flagged/
+
+PROJECT_EXPLANATION.md
+testprompts.md
